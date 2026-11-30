@@ -542,8 +542,8 @@
             el('header', { class: 'di-partner-banner' },
               el('div', {},
                 mono('Dansk Industri · Dit medlemskab'),
-                el('h2', { text: 'Som DI-medlem får du mere end bare Business Pro' }),
-                el('p', { text: 'Dit medlemskab af Dansk Industri giver dig fuld adgang til Business Pro – plus en særlig sektion med dybdegående analyser, indsigt og opinion forbeholdt medlemmer.' }),
+                el('h2', { text: 'Dit DI-medlemskab giver dig mere' }),
+                el('p', { text: 'Ud over dit Business Pro-abonnement får du som DI-medlem adgang til en særlig sektion med dybdegående analyser, indsigt og opinion forbeholdt medlemmer.' }),
                 link('Gå til særlig indsigt, analyse og opinion →', '#forside', true)),
               el('span', { class: 'di-logo' }, el('img', { src: DI_LOGO, alt: 'Dansk Industri' }))))));
       }
