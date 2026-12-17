@@ -181,11 +181,32 @@ footer{font:400 11px/1.6 var(--mono);color:var(--muted);padding:28px 0}
 #dock button,#dock a{min-height:34px;padding:0 12px;border-radius:999px;display:inline-flex;align-items:center}
 #dock button[aria-pressed="true"]{background:#fff;color:#1c181b}
 
+/* Markedsradar: samme gitter, kort og lister som Figma-forsiden */
+.radar{display:grid;grid-template-columns:minmax(0,2.45fr) minmax(0,.62fr);gap:24px;align-items:start}
+.radar-main{border:1px solid var(--line);border-radius:10px;background:transparent}
+.radar h2.radar-title{font-size:22px;margin:0}.radar .sec-head{flex-wrap:wrap}.seg{display:flex;flex-wrap:wrap}.seg .sm-btn{margin:0 0 0 6px}
+.radar-body{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px;align-items:center}
+.radar svg{width:100%;height:auto;display:block}
+.radar .ring{fill:none;stroke:#d9c6ac;stroke-width:1}.radar .ringl{font:500 10px var(--mono);fill:var(--muted)}
+.radar .sector{font:600 11px var(--mono);fill:var(--ink2);text-transform:uppercase;letter-spacing:.06em}
+.radar .pt{cursor:pointer}.radar .pt .hit{fill:transparent;stroke:transparent;stroke-width:2}
+.radar .pt path{stroke:var(--bg);stroke-width:2}.radar .pt.up path{fill:var(--up)}.radar .pt.down path{fill:var(--down)}
+.radar .pt text{font:600 12px var(--sans);fill:var(--ink)}
+.radar .pt.on .hit,.radar .pt:focus-visible .hit{stroke:var(--blue)}.radar .pt:focus{outline:none}
+.quote{margin:8px 0 16px;font-size:13px}.quote b{font:600 30px var(--sans);letter-spacing:-.02em}.quote span{display:block;font:600 15px var(--mono)}
+.idx{display:grid;grid-template-columns:repeat(5,1fr);border-block:1px solid var(--line);margin:14px 0 10px}
+.idx div{padding:10px 8px;font:500 12px var(--mono)}.idx b{display:block;font:600 16px var(--sans)}.idx .mono{display:block;font-size:10px}
+.radar-table summary{cursor:pointer;font-size:12px;color:var(--blue);margin-top:8px}
+.list button{display:flex;justify-content:space-between;gap:8px;width:100%;text-align:left;padding:14px 0;border-bottom:1px solid var(--line);font-size:14px}
+.list button span:last-child{font:500 12px var(--mono);white-space:nowrap}.list button[aria-pressed="true"]{font-weight:700}.list>.note{padding-top:10px}
+
 @media (max-width:960px){
+ .radar{grid-template-columns:minmax(0,1fr)}.radar-body{grid-template-columns:minmax(0,1fr)}
  .grid3{grid-template-columns:1fr 1fr}.grid3>.list,.grid3>aside{grid-column:1/-1}
  .formats{grid-template-columns:1fr 1fr}.ladder{grid-template-columns:1fr 1fr}
 }
 @media (max-width:640px){
+ .idx{grid-template-columns:repeat(2,1fr)}.radar .pt text{font-size:16px}.radar .sector{font-size:13px}
  .wrap{padding:0 16px}
  .nav ul{gap:9px;font-size:10.5px;letter-spacing:0}.nav{gap:8px}.logo,.burger{width:32px;height:32px;font-size:19px}
  .grid3,.grid2,.row3,.bulls,.cock,.formats,.di-cols,.ladder{grid-template-columns:minmax(0,1fr)}

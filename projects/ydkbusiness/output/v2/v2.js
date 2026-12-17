@@ -116,6 +116,7 @@ function front() {
     <div class="stack">${card('eu-stotte', { img: 1, kicker: 1 })}${card('b11')}</div>
     <aside class="list"><h2>Mest læste</h2>${mest}</aside>
   </section>
+  ${Radar.html(isPro())}
   <section class="band">${briefBar()}</section>
   <section class="band">${diBox()}</section>
   <section class="band grid3">
@@ -185,6 +186,7 @@ function pro(sub) {
   return `<div class="wrap page"><span class="mono">Y Business Pro</span><h1>Fra nice to know til need to know</h1><p class="intro">Det åbne Business fortæller, hvad der er sket. Pro fortæller, hvad I kan gøre ved det.</p>
   <div class="row3"><div>${card('lys', { img: 1, deck: 1, kicker: 1 })}</div><div>${card('seco', { img: 1, deck: 1, kicker: 1 })}</div><div class="probox"><span class="mono">Intelligence</span><h3>Op mod 94 milliarder til elnettet: Hvem får ordrerne?</h3><a class="btn light" href="#pro/energinet">Åbn sagsmappen</a></div></div>
   <section><div class="sec-head"><h2>Compass: fire veje ind i fremtiden</h2></div><div class="ladder"><a href="#artikel/d6"><span class="mono">The Thinkers</span><b>Howard Marks</b><p>Hvem kommer til at tjene pengene på AI?</p></a><a href="#artikel/seco"><span class="mono">The Signals</span><b>AI i maskinen</b><p>SECO og robotterne på fabriksgulvet.</p></a><a href="#artikel/eu-stotte"><span class="mono">The Predictions</span><b>Støtte fra 2027</b><p>Nye regler træder i kraft 1. januar. Danmarks valg er åbent.</p></a><a href="#artikel/lys"><span class="mono">The Big Shifts</span><b>Lys i stedet for kobber</b><p>AI's næste flaskehals er forbindelserne.</p></a></div></section>
+  ${Radar.html(isPro())}
   <section><div class="sec-head"><h2>Værktøjer</h2><a href="#cockpit">Åbn Cockpittet →</a></div><div class="row3">${locked('MarkedsMonitor', 'Regnskaber, ledelsesskift og kapitalændringer.', '<div class="blur big"><span>7,4 mia.</span></div>')}${locked('UdbudsMatch', 'Udbud, der passer til jeres ydelser.', '<p class="blur">Tre nye udbud inden for jord og kloak i Vejle og omegn</p>')}${locked('MedieMonitor', 'Sådan omtaler medierne jer og konkurrenterne.', '<p class="blur">Lokal byggevirksomhed skal stå for ombygningen</p>')}</div></section>
   <section><div class="sec-head"><h2>Byggeri · brancheunivers</h2></div><div class="row3">${['b11', 'b7', 'd5'].map(i => card(i, { img: 1, sm: 1, kicker: 1 })).join('')}</div></section></div>`;
 }
@@ -262,7 +264,7 @@ function formater() {
     ['Quick Analysis', 'Én dokumenteret tese', 'Pro', [['Lys skal flytte data', '#artikel/lys']]],
     ['Intelligence', 'Sagsmappe: det ved vi, det mangler vi', 'Pro', [['Energinet', '#pro/energinet']]],
     ['Compass', 'Thinkers, Signals, Predictions, Big Shifts', 'Pro', [['Compass', '#pro'], ['SECO', '#artikel/seco']]],
-    ['Markets og monitorer', 'Data og overvågning, ikke artikler', 'Pro', [['Cockpittet', '#cockpit']]],
+    ['Markets og monitorer', 'Data og overvågning, ikke artikler', 'Radar åben, »Mine selskaber« Pro', [['Markedsradar', '#forside'], ['Cockpittet', '#cockpit']]],
     ['Industriens Stemme', 'Artikel, sociale medier, lyd og video om AI', 'DI-medlemmer', [['DI-universet', '#di']]],
     ['DI Analyser', 'Data, grafer og metode', 'DI-medlemmer', [['Analysen', '#di/analyse']]]];
   return `<div class="wrap page"><span class="mono">Konceptet</span><h1>Business Pro: Én historie, fire dybder</h1><p class="intro">Alle kan se, at noget er sket. Betalingen begynder, hvor læseren skal bruge det til at beslutte, sælge eller beskytte sig.</p>
