@@ -6,9 +6,11 @@ const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const inline = s => esc(s).replace(/\*([^*]+)\*/g, '<em>$1</em>');
 const num = n => n.toLocaleString('da-DK');
-let access = 'anon';
-try { access = sessionStorage.getItem('y2-access') || 'anon'; } catch (_) {}
-const isPro = () => access !== 'anon';
+const LEVELS = ['gratis', 'business', 'pro', 'di'];
+let access = 'gratis';
+try { const s = sessionStorage.getItem('y2-access'); if (LEVELS.includes(s)) access = s; } catch (_) {}
+const isBiz = () => access === 'business';
+const isPro = () => access === 'pro' || access === 'di';
 const isDi = () => access === 'di';
 
 /* ── Indhold samlet i ét register ─────────────────────────────── */
@@ -75,7 +77,9 @@ function head(route) {
   <nav class="nav" aria-label="Hovedmenu"><a class="logo" href="#forside" aria-label="Y forside">y</a><ul>${nav.map(([t, h]) => `<li><a href="${h}" ${t === 'Business' ? 'aria-current="page"' : ''}>${t}</a></li>`).join('')}</ul><a class="burger" href="#formater" aria-label="Menu og formatoversigt">≡</a></nav>
   <div class="ticker" aria-label="Kurser, demotal"><span class="mono quiet">Demotal</span><span><b>Rockwool B</b> 489,80 <span class="up">1,28% ▲</span></span><span><b>Royal Unibrew</b> 489,80 <span class="up">1,32% ▲</span></span><span><b>Torm A</b> 245,00 <span class="down">-1,21% ▼</span></span><span><b>Tryg</b> 169,30 <span class="up">0,18% ▲</span></span><span><b>Vestas</b> 148,25 <span class="down">-0,40% ▼</span></span></div>
   <div class="sub">${isPro()
-    ? `<div class="company"><b>Aagaard Jensen A/S</b><span>Hans Nielsen, salgschef · ${isDi() ? 'Business Pro + DI-medlem' : 'Business Pro'}</span></div><button class="btn" data-access="anon">Log ud</button>`
+    ? `<div class="company"><b>Aagaard Jensen A/S</b><span>Hans Nielsen, salgschef · ${isDi() ? 'Business Pro + DI-medlem' : 'Business Pro'}</span></div><button class="btn" data-access="gratis">Log ud</button>`
+    : isBiz()
+    ? `<div class="company"><b>Aagaard Jensen A/S</b><span>Hans Nielsen, salgschef · Business</span></div><span><a class="btn fill" href="#pro"><span class="pro">Pro</span>Opgradér til Business Pro</a></span><button class="btn" data-access="gratis">Log ud</button>`
     : `<span><a class="btn fill" href="#pro"><span class="pro">Pro</span>Opgradér til Business Pro</a> <a class="btn" href="#formater">Business Pro?</a></span><button class="btn" data-access="pro">Log ind</button>`}</div>
   <nav class="tabs" aria-label="Business">${tabs.map(([t, h]) => `<a href="${h}" ${'#' + route === h ? 'aria-current="page"' : ''}>${t}</a>`).join('')}</nav></div>`;
 }
@@ -283,7 +287,7 @@ function render() {
   head(page);
   $('#main').innerHTML = ROUTES[page](arg);
   $('#foot').innerHTML = `<div class="wrap">Mockup, ikke udgivet. Version 2 · 17. december 2026. Notitser og artikler er ikke dubletkontrolleret eller publiceret i yRails. <a href="../ybusiness-di-artikler.html"><u>Version 1</u></a></div>`;
-  $('#dock').innerHTML = `<span>MOCKUP</span>${[['anon', 'Anonym'], ['pro', 'Pro'], ['di', 'DI-medlem']].map(([k, l]) => `<button data-access="${k}" aria-pressed="${access === k}">${l}</button>`).join('')}<a href="#formater">Formater</a>`;
+  $('#dock').innerHTML = `<span>MOCKUP</span>${[['gratis', 'Gratis'], ['business', 'Business'], ['pro', 'Business Pro'], ['di', 'DI-medlem']].map(([k, l]) => `<button data-access="${k}" aria-pressed="${access === k}">${l}</button>`).join('')}<a href="#formater">Formater</a>`;
   wire(page);
   const target = arg && (page === 'notitser' ? $('#b-' + arg) : page === 'di' ? $('#f-' + arg) : null);
   if (target) target.scrollIntoView({ block: 'center' });
