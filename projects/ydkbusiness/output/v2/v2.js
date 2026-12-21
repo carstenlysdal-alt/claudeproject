@@ -121,6 +121,7 @@ function front() {
     <aside class="list"><h2>Mest læste</h2>${mest}</aside>
   </section>
   ${Radar.html(isPro())}
+  <section class="band"><div class="sec-head"><h2>Features</h2></div><div class="row3">${['marokko', 'it-konsulenter', 'maersk'].map(id => card(id, { deck: 1, kicker: 1 })).join('')}</div></section>
   <section class="band">${briefBar()}</section>
   <section class="band">${diBox()}</section>
   <section class="band grid3">
@@ -152,7 +153,7 @@ function article(id) {
   const full = body(a.body);
   const gate = `<div class="paywall"><div class="fade body" aria-hidden="true" inert>${full}</div><div class="lockover"><span class="mono">${a.di ? 'Dansk Industri · Medlemsadgang' : 'Business Pro'}</span><p>${a.di ? 'Historien er forbeholdt DI’s medlemmer.' : 'Læs hele analysen og se, hvad den betyder for jer.'}</p><button class="btn light" data-access="${a.di ? 'di' : 'pro'}">${a.di ? 'Bekræft DI-medlemskab (demo)' : 'Få adgang (demo)'}</button></div></div>`;
   const src = a.sources ? `<details class="editorial"><summary>Redaktionsvisning: kilder (ikke til publicering)</summary>${Array.isArray(a.sources) ? `<ul>${a.sources.map(([t, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('')}</ul>` : `<p>${esc(a.sources)}</p>`}</details>` : '';
-  const rel = (a.id[0] === 'd' ? ['d7', 'd1', 'd2', 'd3', 'd4'] : ['vestas', 'marokko', 'lys', 'seco', 'eu-stotte']).filter(x => x !== a.id).slice(0, 3);
+  const rel = (a.id[0] === 'd' ? ['d7', 'd1', 'd2', 'd3', 'd4'] : ['vestas', 'marokko', 'it-konsulenter', 'maersk', 'lys', 'seco', 'eu-stotte']).filter(x => x !== a.id).slice(0, 3);
   return `<div class="wrap"><article class="article">
     <div class="meta"><span class="tag">${esc(a.style)}</span>${tags(a)}<span class="mono quiet">${esc(a.cat)}</span></div>
     <h1>${esc(a.title)}</h1><p class="deck">${esc(a.deck)}</p>
@@ -262,7 +263,7 @@ function formater() {
   const rows = [
     ['Bulletin', 'Ét punkt, én kilde, ca. 100 ord', 'Åben', [['Notitser', '#notitser']]],
     ['Standard', 'Nyheden først, Hvad sker der?, baggrund', 'Åben', [['Vestas', '#artikel/vestas'], ['EU-støtte', '#artikel/eu-stotte']]],
-    ['Feature', 'Fortælling med stort billede', 'Åben', [['Marokko', '#artikel/marokko']]],
+    ['Feature', 'Fortælling med stort billede', 'Åben', [['Marokko', '#artikel/marokko'], ['IT-konsulenter og AI', '#artikel/it-konsulenter'], ['Mærsk og overkapacitet', '#artikel/maersk']]],
     ['Liveblog', 'Tidsstemplede opdateringer', 'Åben', [['Business Live', '#live']]],
     ['Morning Intelligence', 'Prioriteret brief, tekst og lyd', 'Åben i mockup', [['Dagens brief', '#brief']]],
     ['Quick Analysis', 'Én dokumenteret tese', 'Pro', [['Lys skal flytte data', '#artikel/lys']]],
