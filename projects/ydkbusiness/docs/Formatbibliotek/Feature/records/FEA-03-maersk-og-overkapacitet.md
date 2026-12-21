@@ -176,7 +176,7 @@ Titel 73 tegn. Manchet 29 ord. Fire mellemrubrikker. Én graf. Otte kilder. Inge
 
 ## Hvad AI ikke må kopiere
 
-- »Det har Mærsk kunnet aflæse i regnskabet« lader 46 procents højere fragtrate følge af omvejen. Teksten dokumenterer ikke, at omvejen forårsagede stigningen. Før godkendelse: tilføj belæg eller omskriv.
+- »Det har Mærsk kunnet aflæse i regnskabet« lader 46 procents højere fragtrate følge af omvejen. Teksten dokumenterer ikke, at omvejen forårsagede stigningen. Rettet i v2-mockuppen 21. december 2026: sætningen er omskrevet, så den ikke påstår en årsag, og teksten her er den leverede, uændrede version.
 - »Det er et vigtigt modperspektiv til fortællingen om overkapacitet« er metakommentar. Lad modperspektivet stå uden at pege på det.
 - Slagsætningen »Det interessante ved sejladsen er ikke lasten. Det er ruten.« og den afsluttende, retoriske spørgsmålsform.
 - Titlens »en dyr fornøjelse« er en vurdering, teksten kun delvist dokumenterer.
