@@ -4,20 +4,12 @@ format: Feature
 adgang: Åben
 kategori: Transport · Shipping
 dato: 20.–21. december 2026 (kilder dateret 2. november–18. december)
-ordtal: ca. 704 ord i brødteksten (uden manchet, graf og kilder)
 status: kandidat (betinget)
-godkendelse: afventer chefredaktør
-faktatjek: ikke uafhængigt efterprøvet
-kilde_i_repo: leveret af redaktionen 21. december 2026 (Y-Business-to-features.md); ikke i v2-mockuppen
 ---
 
-# FEA-03 · Det der er godt for verdenshandelen kan blive en dyr fornøjelse for Mærsk
+# Det der er godt for verdenshandelen kan blive en dyr fornøjelse for Mærsk
 
-## Teksten
-
-Ordret som leveret 21. december 2026. Teksten er en kandidat: den er ikke dubletkontrolleret, ikke publiceret i yRails og ikke godkendt af chefredaktøren.
-
-**Manchet.** Efter en periode med ekstraordinære fragtrater står verdens containerrederier over for et paradoks. Flere skibe, kortere sejlruter og en voksende verdenshandel kan tilsammen sende indtjeningen i den forkerte retning.
+Efter en periode med ekstraordinære fragtrater står verdens containerrederier over for et paradoks. Flere skibe, kortere sejlruter og en voksende verdenshandel kan tilsammen sende indtjeningen i den forkerte retning.
 
 Ifølge Mærsks sejlplan skulle containerskibet Alette Maersk søndag den 20. december påbegynde sin rejse fra Shanghai mod Europa.
 
@@ -114,7 +106,7 @@ Når Alette Maersk efter planen vender tilbage til Danmark, vil skibet således 
 
 Hvor meget kan de tjene på verdenshandelen, når den igen begynder at fungere mere effektivt?
 
-## Researchmateriale og kilder
+## Kilder
 
 - [Mærsk – Ændringer af Gemini-samarbejdets sejlruter, 16. november 2026](https://www.maersk.com/news/articles/2026/11/16/structural-changes-ae1-ae2-ae3-gemini-trans-suez)
 - [Mærsk – Markedsopdatering, december 2026](https://www.maersk.com/news/articles/2026/12/02/europe-market-update-december)
@@ -124,62 +116,3 @@ Hvor meget kan de tjene på verdenshandelen, når den igen begynder at fungere m
 - [Container News – BIMCO warns of significant container shipping oversupply in 2027 and 2028](https://container-news.com/bimco-warns-of-significant-container-shipping-oversupply-in-2027-and-2028/)
 - [SAFETY4SEA – BIMCO: Record ship deliveries to weaken container shipping market in 2027 and 2028](https://safety4sea.com/bimco-record-ship-deliveries-to-weaken-container-shipping-market-in-2027-and-2028/)
 - [S&P Global – Overcapacity looms for global container shipping in 2027](https://www.spglobal.com/energy/en/news-research/latest-news/shipping/121826-commodities-2027-overcapacity-looms-for-global-container-shipping-in-2027)
-
-Det oprindelige researchmateriale (PDF'er, regnskaber, analyser) ligger ikke i repoet og skal vedlægges ved godkendelse.
-
-## Revisioner fra forfatteren
-
-### Talrevision
-
-| Påstand | Kildested | Status |
-|---|---|---|
-| Alette Maersk, 20. december | Mærsks offentliggjorte sejlplan, AE3 | Bekræftet som planlagt |
-| Fragtrater steget 46 pct. | Mærsk, kvartalsregnskab, side 9 | Bekræftet |
-| Godsmængde faldet 0,8 pct. | Mærsk, side 9 | Bekræftet |
-| EBIT fra 567 til 2.591 mio. dollar | Mærsk, side 9 | Bekræftet |
-| Flådekapacitet øges 24,7 pct. | BIMCO via Container News | Bekræftet som prognose |
-| Godsmængder vokser 3-5 pct. årligt | BIMCO via SAFETY4SEA | Bekræftet som prognose |
-| Overkapacitet i 2027 og 2028 | BIMCO, decemberprognose | Bekræftet som prognose |
-
-### Citatrevision
-
-| Citat | Original og kilde | Status |
-|---|---|---|
-| Trods fortsat geopolitisk usikkerhed og forstyrrelser har verdenshandelen vist sig bemærkelsesværdigt robust | “Despite continued geopolitical uncertainty and disruptions, global trade has remained remarkably resilient.” – Vincent Clerc, kvartalsmeddelelse | Bekræftet, oversat |
-
-### Åbne spørgsmål
-
-- Hvor meget skibskapacitet frigør Mærsks tilbagevenden til Suezkanalen?
-- Hvordan forventer Mærsk, at overkapaciteten vil påvirke fragtrater og indtjening i 2027?
-- Oplever danske importvirksomheder allerede forbedrede priser og leveringsvilkår?
-
-*Dokumentbaseret feature. Alette Maersks faktiske afsejling er ikke selvstændigt verificeret. BIMCO's fulde rapport kræver medlemsadgang, hvorfor prognosetallene er verificeret gennem branchemediernes gengivelse. Der er ikke foretaget egne interviews.*
-
-## Style og formål
-
-Feature (dokumentbaseret erhvervsfortælling). Formål: at forklare paradokset, at kortere sejlruter og vækst i verdenshandlen kan presse rederiernes indtjening.
-
-## Begrundelse (udkast til chefredaktørens godkendelse)
-
-Åbningen er en dokumenteret sejlplan (Alette Maersk, 20. december, Shanghai mod Europa via Suez og Aarhus), og teksten siger selv, at det interessante er ruten. Forløbet bygger paradokset op i fire skridt (omvejen gav højere rater, skibene er allerede bestilt, Mærsks modperspektiv, kunderne). Modperspektivet er en navngiven stemme (Vincent Clerc, oversat citat). Teksten skriver forbeholdene ud: EBIT-stigningen skyldes delvist lavere afskrivninger, flådetallene er prognoser, og kapaciteten på papiret er ikke den kapacitet, kunderne kan købe (S&P Global).
-
-## Struktur, længde og moduler
-
-Titel 73 tegn. Manchet 29 ord. Fire mellemrubrikker. Én graf. Otte kilder. Ingen »Hvad sker der?«-boks. Ét citat (Clerc). Ingen interview.
-
-## Hvad AI skal lære
-
-- Åbn med en dokumenteret hændelse (sejlplanen) frem for en opdigtet scene.
-- Forbehold direkte i teksten: afskrivninger bag EBIT, prognoser som prognoser.
-- En navngiven modstemme (Clerc), og en tredjepart (S&P) der relativerer tallene.
-- Revision med sidetal og markering af, hvad der er prognose.
-
-## Hvad AI ikke må kopiere
-
-- »Det har Mærsk kunnet aflæse i regnskabet« lader 46 procents højere fragtrate følge af omvejen. Teksten dokumenterer ikke, at omvejen forårsagede stigningen. Rettet i v2-mockuppen 21. december 2026: sætningen er omskrevet, så den ikke påstår en årsag, og teksten her er den leverede, uændrede version.
-- »Det er et vigtigt modperspektiv til fortællingen om overkapacitet« er metakommentar. Lad modperspektivet stå uden at pege på det.
-- Slagsætningen »Det interessante ved sejladsen er ikke lasten. Det er ruten.« og den afsluttende, retoriske spørgsmålsform.
-- Titlens »en dyr fornøjelse« er en vurdering, teksten kun delvist dokumenterer.
-- BIMCOs egen rapport er ikke læst (kræver medlemsadgang). Prognosetallene er hentet fra branchemediers gengivelse. Skriv det i teksten, ikke kun i noten.
-- Alette Maersks faktiske afsejling er ikke efterprøvet, og teksten blander planlagt og afholdt tid (»skulle … påbegynde«, »efter planen vender tilbage«).
-- Ingen interview, og kun ét citat.

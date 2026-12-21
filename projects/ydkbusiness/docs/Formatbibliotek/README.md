@@ -10,9 +10,9 @@ Udgangspunkt: Notion, »10 · Redaktionelle styles og formater« (16. december 2
 Formatbibliotek/
 ├── README.md
 ├── Faelles-regler.md            Sprog, journalistik, arbejdsgang, tjekliste
-├── Bulletin/   Format.md  Prompt.md  records/  (BUL-01 … BUL-08)
-├── Standard/   Format.md  Prompt.md  records/  (STD-01 … STD-04)
-└── Feature/    Format.md  Prompt.md  records/  (FEA-01 … FEA-03)
+├── Bulletin/   Format.md  Prompt.md  Annoteringer.md  records/  (BUL-01 … BUL-08)
+├── Standard/   Format.md  Prompt.md  Annoteringer.md  records/  (STD-01 … STD-04)
+└── Feature/    Format.md  Prompt.md  Annoteringer.md  records/  (FEA-01 … FEA-03)
 ```
 
 | Format | yRails-style | Formål | Records |
@@ -21,7 +21,7 @@ Formatbibliotek/
 | [Standard](Standard/Format.md) | Standard | Dækkende erhvervsnyhed med flere kilder | 4 kandidater |
 | [Feature](Feature/Format.md) | Feature | Fortælling om person, virksomhed eller forandring | 3 kandidater |
 
-Prompten ligger i `Prompt.md` i hver mappe. Den bruger records som eksempler: `{{REFERENCER}}` fyldes med to til tre records af samme format og, hvis muligt, samme kategori.
+Records er rene artikler: titel, tekst og kilder, uden kommentarer. Redaktionelle noter (style og formål, begrundelse, hvad AI skal lære og ikke må kopiere) ligger i `Annoteringer.md` i hver formatmappe. Prompten ligger i `Prompt.md` i hver mappe. Den bruger records som eksempler: `{{REFERENCER}}` fyldes med to til tre records af samme format og, hvis muligt, samme kategori.
 
 ## Sådan bruges det
 
@@ -37,7 +37,7 @@ Prompten ligger i `Prompt.md` i hver mappe. Den bruger records som eksempler: `{
 
 Notion kræver tre til fem godkendte referencecases pr. style:
 
-- **Bulletin:** otte kandidater. BUL-04, BUL-05, BUL-07 og BUL-08 har en svaghed, der er beskrevet i recorden og skal rettes først. BUL-06 mangler attribution i punkt 3.
+- **Bulletin:** otte kandidater. BUL-04, BUL-05, BUL-07 og BUL-08 har en svaghed, der er beskrevet i `Bulletin/Annoteringer.md` og skal rettes først. BUL-06 mangler attribution i punkt 3.
 - **Standard:** fire kandidater. STD-03 og STD-04 mangler kildelinks.
 - **Feature:** tre kandidater. FEA-02 og FEA-03 er de egentlige best practice-eksempler (cirka 860 og 700 ord, med talrevision, citatrevision og modperspektiv). Begge er dokumentbaserede uden interview og har hver en kendt svaghed, der er noteret under »Hvad AI ikke må kopiere«. FEA-01 er kort og uden navngiven stemme og bør kun bruges som eksempel på, hvad der ikke er nok.
 
@@ -65,4 +65,4 @@ Frister er ikke aftalt. De sættes, når chefredaktøren har set kandidaterne.
 
 ## Tilføj en record
 
-Hver record har de syv felter, Notion kræver: teksten, researchmaterialet og kildelinks, style og formål, redaktørens begrundelse, struktur og længde, hvad AI skal lære, og hvad AI ikke må kopiere. Navngiv filen `FORMAT-nr-emne.md`. Giv den status `kandidat`, til chefredaktøren har godkendt den.
+Læg artiklen i `records/` med titel, tekst og kilder og en kort frontmatter (id, format, adgang, kategori, dato, status). Navngiv filen `FORMAT-nr-emne.md`. Skriv de syv felter, Notion kræver (style og formål, redaktørens begrundelse, struktur og længde, hvad AI skal lære, hvad AI ikke må kopiere, samt researchmateriale), i `Annoteringer.md`. Giv recorden status `kandidat`, til chefredaktøren har godkendt den.

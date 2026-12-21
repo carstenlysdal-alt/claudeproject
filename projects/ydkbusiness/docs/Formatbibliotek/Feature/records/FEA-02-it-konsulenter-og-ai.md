@@ -4,20 +4,12 @@ format: Feature
 adgang: Åben
 kategori: Teknologi · IT-konsulenter
 dato: 17.–21. december 2026 (kilder dateret 15.–17. december)
-ordtal: ca. 858 ord i brødteksten (uden manchet, graf og kilder)
 status: kandidat (betinget)
-godkendelse: afventer chefredaktør
-faktatjek: ikke uafhængigt efterprøvet
-kilde_i_repo: leveret af redaktionen 21. december 2026 (Y-Business-to-features.md); ikke i v2-mockuppen
 ---
 
-# FEA-02 · Da konsulenthusene fik en konkurrent der kunne arbejde døgnet rundt
+# Da konsulenthusene fik en konkurrent der kunne arbejde døgnet rundt
 
-## Teksten
-
-Ordret som leveret 21. december 2026. Teksten er en kandidat: den er ikke dubletkontrolleret, ikke publiceret i yRails og ikke godkendt af chefredaktøren.
-
-**Manchet.** Virksomhederne bruger stadig flere penge på kunstig intelligens og færre på eksterne IT-ydelser. For danske konsulenthuse som Netcompany og NNIT kan det betyde et opgør med selve forretningsmodellen.
+Virksomhederne bruger stadig flere penge på kunstig intelligens og færre på eksterne IT-ydelser. For danske konsulenthuse som Netcompany og NNIT kan det betyde et opgør med selve forretningsmodellen.
 
 36 procent.
 
@@ -128,7 +120,7 @@ For konsulenthusene er det derfor ikke givet, at behovet for deres arbejde blive
 
 Men det er heller ikke givet, at de fremover kan tage sig betalt for det på samme måde.
 
-## Researchmateriale og kilder
+## Kilder
 
 - [Zip – Enterprise AI Index, 17. december 2026](https://zip.com/blog/enterprise-ai-spend-model-labs)
 - [The Information – How Anthropic Is Eating IT Services and Niche AI Apps](https://www.theinformation.com/newsletters/applied-ai/anthropic-eating-services-niche-ai-apps/)
@@ -136,64 +128,3 @@ Men det er heller ikke givet, at de fremover kan tage sig betalt for det på sam
 - [Netcompany – Kvartalsregnskab](https://ne-cdn.eurolandir.com/press-releases-attachments./4199079/68-company-announcement-q3-2026.pdf)
 - [Netcompany – Ledelsens kommentar til kvartalsregnskabet](https://view.news.eu.nasdaq.com/view?id=b03c53333dcf23b7d6b80461bb3e8da3f&lang=en)
 - [NNIT – Kvartalsregnskab og ny strategi](https://www.nnit.com/media/j1af0nmm/nnit_company-announcement_q3-2026_final.pdf)
-
-Det oprindelige researchmateriale (PDF'er, regnskaber, analyser) ligger ikke i repoet og skal vedlægges ved godkendelse.
-
-## Revisioner fra forfatteren
-
-### Talrevision
-
-| Påstand | Kilde | Status |
-|---|---|---|
-| 36 pct. fald i IT-ydelser | The Information, Zip-data | Bekræftet via sekundærkilde |
-| 2,8 til 12,7 pct. | Zip Enterprise AI Index | Bekræftet |
-| 18 mia. dollar | Zip Enterprise AI Index | Bekræftet |
-| 58,8 pct. i Danmark og Holland | Eurostat | Bekræftet |
-| Mindst ti ansatte | Eurostats populationsafgrænsning | Bekræftet |
-| 32,5 pct. i EU | Eurostat | Bekræftet |
-| 42,9 til 48,5 pct. bruttomargin | Netcompany, side 7 | Bekræftet |
-| 8,1 pct. omsætningsvækst | Netcompany, side 3 | Bekræftet |
-| 5,1 pct. omsætningsfald | NNIT, side 2 | Bekræftet |
-| Strategi frem mod 2030 | NNIT, side 4 | Bekræftet |
-
-### Citatrevision
-
-| Citat | Original ordlyd og kilde | Status |
-|---|---|---|
-| Udbredelsen af AI accelererer stadig | “AI adoption is still accelerating” – André Rogaczewski, kvartalsmeddelelse | Bekræftet, oversat |
-
-### Åbne spørgsmål
-
-- Hvordan udvikler efterspørgslen efter fakturerbare konsulenttimer sig i Danmark?
-- Hvordan ændrer Netcompany og NNIT deres pris- og kontraktmodeller?
-- Hvor stor en del af produktivitetsgevinsten tilfalder kunderne?
-
-*Dette er en dokumentbaseret feature uden egne interviews. Citatet stammer fra en selskabsmeddelelse. De særskilte fællesregler og referenceartikler, som prompten henviser til, var ikke vedlagt.*
-
-## Style og formål
-
-Feature (dokumentbaseret erhvervsfortælling). Formål: at forklare, hvorfor AI udfordrer timebaseret afregning i konsulenthuse, og hvordan Netcompany og NNIT placerer sig forskelligt.
-
-## Begrundelse (udkast til chefredaktørens godkendelse)
-
-Åbningen er et enkelt tal (»36 procent«) med kilde og afgrænsning (medianvirksomhed blandt Zips kunder, tolv måneder til oktober). Forløbet skifter perspektiv i hvert afsnit: markedstal, forretningsmodel, Netcompany, NNIT, leverandørerne, kunderne. Teksten skiller selv det dokumenterede fra det, der ikke er dokumenteret: den siger, at NNITs tilbagegang ikke kan tilskrives AI, og at der ikke findes danske tal for faldet i køb af IT-ydelser. Modperspektivet er konkret (billigere udvikling kan øge efterspørgslen). Hvert tal står i en talrevision med sidetal, og det eneste citat i en citatrevision med original ordlyd.
-
-## Struktur, længde og moduler
-
-Titel 67 tegn. Manchet 28 ord. Fem mellemrubrikker. Én graf. Seks kilder. Ingen »Hvad sker der?«-boks. Ét citat (Rogaczewski), ingen pullquote eller faktaboks. Ingen interview.
-
-## Hvad AI skal lære
-
-- Åbn med ét tal og afgræns det (hvem, hvornår, hvor).
-- Sig udtrykkeligt, hvad materialet ikke kan bevise (»Der er således ikke belæg for at tilskrive tilbagegangen kunstig intelligens«).
-- Vis begge muligheder: det, der taler for og imod konsulenthusenes udfordring.
-- Talrevision med sidetal og citatrevision med original ordlyd.
-
-## Hvad AI ikke må kopiere
-
-- Titlens »en konkurrent der kunne arbejde døgnet rundt« er billedsprog uden dækning i teksten. Intet i brødteksten handler om døgndrift.
-- Retoriske spørgsmål som overgang og afslutning (»Hvordan skal det tjene penge på at arbejde mindre?«, »Spørgsmålet er, om kunderne vil betale …«). Brug dem ikke som fast greb.
-- Slagsætninger i fast rytme (»Teknologien er den samme. De økonomiske incitamenter er vidt forskellige.«) og afslutningen »Men det er heller ikke givet …«. Det er symmetri for symmetriens skyld.
-- »Tallene bør vække interesse på direktionsgangene« er redaktionel vurdering uden belæg.
-- 36-procenttallet stammer fra The Information, ikke fra Zips eget indeks (sekundærkilde, markeret i talrevisionen). Kopiér ikke praksissen uden at sige det i teksten.
-- Ingen stemme uden for en selskabsmeddelelse: ét oversat citat. Det er ikke et interview.
