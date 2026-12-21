@@ -121,7 +121,7 @@ function front() {
     <aside class="list"><h2>Mest læste</h2>${mest}</aside>
   </section>
   ${Radar.html(isPro())}
-  <section class="band"><div class="sec-head"><h2>Features</h2></div><div class="row3">${['marokko', 'it-konsulenter', 'maersk'].map(id => card(id, { deck: 1, kicker: 1 })).join('')}</div></section>
+  <section class="band"><div class="sec-head"><h2>Features</h2></div><div class="row3">${['marokko', 'it-konsulenter', 'maersk'].map(id => card(id, { img: 1, deck: 1, kicker: 1 })).join('')}</div></section>
   <section class="band">${briefBar()}</section>
   <section class="band">${diBox()}</section>
   <section class="band grid3">

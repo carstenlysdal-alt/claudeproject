@@ -1,5 +1,23 @@
 // Fotos fra Wikimedia Commons (fri licens med kreditering). Kontrollér licens før publicering.
 window.IMG={
+ "maersk": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Maersk_Majestic.jpg/1280px-Maersk_Majestic.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Maersk_Majestic.jpg",
+  "alt": "Containerskibet Majestic Mærsk ved kaj",
+  "credit": "Illustrationsfoto. Foto: Davepark / Wikimedia Commons, CC BY-SA 3.0"
+ },
+ "it-konsulenter": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/CERN_Computer_Center_04.jpg/1280px-CERN_Computer_Center_04.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CERN_Computer_Center_04.jpg",
+  "alt": "Rækker af databånd i et stort datacenter",
+  "credit": "Illustrationsfoto. Foto: SimonWaldherr / Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "lokalinvest": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/BoasTradingRoom.JPG/1280px-BoasTradingRoom.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:BoasTradingRoom.JPG",
+  "alt": "Handelsrum med skærme og kurstavler",
+  "credit": "Illustrationsfoto. Foto: Eustress / Wikimedia Commons, CC BY-SA 3.0"
+ },
  "marokko": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Porte-conteneurs_Maersk_Congo_Tanger_med.jpg/1280px-Porte-conteneurs_Maersk_Congo_Tanger_med.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Porte-conteneurs_Maersk_Congo_Tanger_med.jpg",
